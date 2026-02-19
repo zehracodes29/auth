@@ -479,7 +479,7 @@ export default function MainPage() {
 
         {/* THE TWO BUTTONS */}
         <div className="cta-group">
-          <a href="/signup/page.tsx" className="btn-signup">
+          <a href="/signup" className="btn-signup">
             Get Started — It's Free
             <span className="arr">
               <svg width="17" height="17" viewBox="0 0 17 17" fill="none">
